@@ -6,7 +6,7 @@ Visual Studio Code is a very lightweight and useful IDE (text editor) for progra
 
 3. Press `Ctrl + shift + p` top open the command palette, then type `C/C++: Edit Configurations (JSON)`. You can also edit the configuration via the UI if that's more your style, but you wont be able to change the configuration name.
 
-4. Copy and Paste the template below into the file. You will need to change `/path/to/devkitpro` to your actual installation directory. On Windows, this defaults to `C:/devkitPro`. For Linux, it's usually `/opt/devkitpro`. 
+4. Copy and Paste the template below into the file. You will need to change `/path/to/devkitpro` to your actual installation directory. On Windows, this defaults to `C:/devkitPro`. For Linux, it's usually `/opt/devkitpro`. Don't forget to change it in compilerPath as well!
 
 5. You're done! There is still more that can be set up, such as setting up build tasks for `make` and `clean`, but that isn't strictly necessary for writing plugins and we will cover that in a separate section. For now, VS Code has a built in command line that you can use to `make` and `clean` so you don't need a CLI separate window open
 
@@ -18,8 +18,7 @@ Visual Studio Code is a very lightweight and useful IDE (text editor) for progra
             "includePath": [
                 "/path/to/devkitPro/devkitA64/aarch64-none-elf/include/**",
                 "/path/to/devkitPro/devkitA64/lib/gcc/aarch64-none-elf/8.3.0/include/**",
-                "/path/to/devkitPro/libnx/include/**",
-                "/path/to/devkitPro/portlibs/switch/include/**"
+                "/path/to/devkitPro/libnx/include/**"
             ],
             "defines": [
                 "SWITCH",
